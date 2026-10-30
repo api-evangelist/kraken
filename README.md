@@ -1,4 +1,4 @@
-# Kraken (kraken)
+# Kraken
 
 <!-- API-EVANGELIST-PROVENANCE:BEGIN -->
 > ### About this repository
@@ -66,397 +66,338 @@
 
 Kraken is one of the world's largest and longest-running cryptocurrency exchanges, founded in 2011 and headquartered in San Francisco. Kraken offers Spot and Futures trading, staking and yield through Kraken Earn, NFT marketplace access, OTC services, custody, prime brokerage, and a B2B Embed surface for partners. Kraken exposes a comprehensive set of APIs spanning REST, WebSocket, and FIX across the Spot exchange, Futures exchange (Kraken Futures, formerly Crypto Facilities), institutional services (Custody, OTC, Prime), and partner integration surfaces (Embed, Ramp, OAuth).
 
-**APIs.json:** [https://docs.kraken.com/api/](https://docs.kraken.com/api/)
+**Areas:** Kraken · Cryptocurrency · Exchange · Trading · Market Data · Spot Trading · Futures · Derivatives · Staking · Earn · NFT · WebSocket
 
-## Tags
+## Kraken on APIs.io
 
-- Cryptocurrency
-- Exchange
-- Trading
-- Market Data
-- Spot Trading
-- Futures
-- Derivatives
-- Staking
-- Earn
-- NFT
-- WebSocket
-- FIX
-- Custody
-- OTC
-- Prime Brokerage
-- Embed
-- OAuth
-- Public APIs
+Everything profiled for Kraken is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/kraken/](https://apis.io/providers/kraken/)** — or go straight to one of the APIs or properties below.
 
-## Timestamps
+### APIs (24)
 
-- **Created:** 2026-05-28
-- **Modified:** 2026-05-30
+- [Kraken Spot WebSocket API v2](https://apis.io/apis/kraken/kraken-spot-websocket-api-v2/) — Real-time market data and private user data over WebSocket v2 using subscribe/unsubscribe semantics. Public channels include ticker (L1), book (L2), trade,…
+- [Kraken Spot WebSocket API v1 (Legacy)](https://apis.io/apis/kraken/kraken-spot-websocket-api-v1-legacy/) — Legacy Kraken Spot WebSocket API. Continues to operate alongside v2 but v2 is the recommended path for new integrations. Public channels include ticker,…
+- [Kraken Futures WebSocket API](https://apis.io/apis/kraken/kraken-futures-websocket-api/) — Real-time market data and private user feeds for Kraken Futures over WebSocket. Public feeds include trade, book, ticker, ticker_lite, heartbeat; private…
+- [Kraken FIX API](https://apis.io/apis/kraken/kraken-fix-api/) — FIX 4.4 / 5.0 SP2 protocol access for Kraken Spot and Futures, used by institutional and high-frequency clients. Provides order management (NewOrderSingle,…
+- [Kraken NFT API](https://apis.io/apis/kraken/kraken-nft-api/) — REST API for Kraken's NFT marketplace surfaces: collections, asset lookups, listings, offers, watchlist, and user portfolio views. The NFT API is consumed…
+- [Kraken Earn API](https://apis.io/apis/kraken/kraken-earn-api/) — REST endpoints for Kraken Earn (staking, yield, rewards). Lists strategies, allocates funds to a strategy, deallocates funds, and surfaces allocation status…
+- [Kraken Embed REST API](https://apis.io/apis/kraken/kraken-embed-rest-api/) — B2B integration API enabling partners to embed Kraken trading, custody, and Earn capabilities into their own products. Provides user management, assets,…
+- [Kraken OAuth REST API](https://apis.io/apis/kraken/kraken-oauth-rest-api/) — OAuth 2.0 authorization surface allowing third-party applications to request scoped delegated access to a Kraken account holder's data and trading capabilities.
+- [Kraken Ramp REST API](https://apis.io/apis/kraken/kraken-ramp-rest-api/) — Fiat on/off-ramp API surface that lets partner applications offer crypto purchase and conversion experiences powered by Kraken liquidity.
+- [Kraken Custody REST API](https://apis.io/apis/kraken/kraken-custody-rest-api/) — Institutional custody API providing programmatic access to vaulting, sub-vaulting, wallet generation, transfers, and policy/governance configuration for…
+- [Kraken OTC REST API](https://apis.io/apis/kraken/kraken-otc-rest-api/) — Over-the-counter execution API for institutional clients to request quotes (RFQ), execute block trades, and retrieve OTC trade history.
+- [Kraken Prime REST + WebSocket + FIX API](https://apis.io/apis/kraken/kraken-prime-rest-websocket-fix-api/) — Prime brokerage API surface (REST, WebSocket, FIX) for institutional clients consolidating execution, custody, financing, and reporting under a single…
+- [Kraken Account API](https://apis.io/apis/kraken/kraken-account-api/) — Accounts, positions, orders, fills
+- [Kraken Account Data API](https://apis.io/apis/kraken/kraken-account-data-api/) — Private endpoints returning account-scoped data
+- [Kraken Auth API](https://apis.io/apis/kraken/kraken-auth-api/) — API key checks
+- [Kraken Charts API](https://apis.io/apis/kraken/kraken-charts-api/) — OHLC candle data and analytics
+- [Kraken Earn API](https://apis.io/apis/kraken/kraken-earn-api/) — Staking and yield allocation endpoints
+- [Kraken Funding API](https://apis.io/apis/kraken/kraken-funding-api/) — Private endpoints for deposits, withdrawals, and transfers
+- [Kraken History API](https://apis.io/apis/kraken/kraken-history-api/) — Account, execution, order, trigger, and market history
+- [Kraken Market Data API](https://apis.io/apis/kraken/kraken-market-data-api/) — Public market data (no authentication required)
+- [Kraken Subaccounts API](https://apis.io/apis/kraken/kraken-subaccounts-api/) — Subaccount creation and inter-account transfers
+- [Kraken Trading API](https://apis.io/apis/kraken/kraken-trading-api/) — Order placement, edit, and cancellation
+- [Kraken Transfers API](https://apis.io/apis/kraken/kraken-transfers-api/) — Wallet, margin, and subaccount transfers
+- [Kraken WebSocket API](https://apis.io/apis/kraken/kraken-websocket-api/) — Endpoints that mint tokens for private WebSocket subscriptions
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Arazzo workflows (10)
+
+Multi-step workflows that chain operations into a business task.
+
+- [Kraken Amend an Open Order](https://apis.io/arazzos/kraken/kraken-amend-open-order-workflow/)
+- [Kraken Balance-Aware Spot Buy](https://apis.io/arazzos/kraken/kraken-balance-aware-buy-workflow/)
+- [Kraken Cancel and Replace a Spot Order](https://apis.io/arazzos/kraken/kraken-cancel-and-replace-order-workflow/)
+- [Kraken Allocate Earn Funds and Confirm](https://apis.io/arazzos/kraken/kraken-earn-allocate-and-confirm-workflow/)
+- [Kraken Fund the Futures Wallet from Spot](https://apis.io/arazzos/kraken/kraken-fund-futures-wallet-workflow/)
+- [Kraken Futures Account Snapshot](https://apis.io/arazzos/kraken/kraken-futures-account-snapshot-workflow/)
+- [Kraken Place a Futures Order](https://apis.io/arazzos/kraken/kraken-place-futures-order-workflow/)
+- [Kraken Preflight and Place Spot Order](https://apis.io/arazzos/kraken/kraken-preflight-place-spot-order-workflow/)
+- [Kraken Reconcile Spot Trade History](https://apis.io/arazzos/kraken/kraken-reconcile-trade-history-workflow/)
+- [Kraken Withdraw Funds with Fee Preview](https://apis.io/arazzos/kraken/kraken-withdraw-funds-workflow/)
+
+#### AsyncAPI (1)
+
+Event-driven and webhook contracts.
+
+- [Kraken Spot WebSocket API v2](https://apis.io/asyncapis/kraken/kraken-asyncapi/)
+
+#### Event channels (6)
+
+Individual events and webhooks the provider emits.
+
+- [book](https://apis.io/channels/kraken/book/)
+- [instrument](https://apis.io/channels/kraken/instrument/)
+- [ohlc](https://apis.io/channels/kraken/ohlc/)
+- [ping](https://apis.io/channels/kraken/ping/)
+- [ticker](https://apis.io/channels/kraken/ticker/)
+- [trade](https://apis.io/channels/kraken/trade/)
+
+#### GraphQL (1)
+
+GraphQL schemas.
+
+- [Moved to /providers/kraken/](https://apis.io/graphqls/kraken/kraken-graphql/)
+
+#### MCP servers (1)
+
+Model Context Protocol servers that expose the API to agents.
+
+- [kraken](https://apis.io/servers/kraken/kraken/)
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [Kraken Agentic Access](https://apis.io/agentic-access/kraken/kraken-agentic-access/)
+
+#### JSON Schema (117)
+
+The data models the API reads and writes.
+
+- [Account](https://apis.io/schemas/kraken/futures-rest-account/)
+- [AccountsResponse](https://apis.io/schemas/kraken/futures-rest-accounts-response/)
+- [EditOrderFuturesRequest](https://apis.io/schemas/kraken/futures-rest-edit-order-futures-request/)
+- [Instrument](https://apis.io/schemas/kraken/futures-rest-instrument/)
+- [InstrumentsResponse](https://apis.io/schemas/kraken/futures-rest-instruments-response/)
+- [SendOrderRequest](https://apis.io/schemas/kraken/futures-rest-send-order-request/)
+- [Ticker](https://apis.io/schemas/kraken/futures-rest-ticker/)
+- [TickersResponse](https://apis.io/schemas/kraken/futures-rest-tickers-response/)
+- [Asset](https://apis.io/schemas/kraken/kraken-asset/)
+- [BookData](https://apis.io/schemas/kraken/kraken-book-data/)
+- [BookEnvelope](https://apis.io/schemas/kraken/kraken-book-envelope/)
+- [Candle](https://apis.io/schemas/kraken/kraken-candle/)
+- [InstrumentEnvelope](https://apis.io/schemas/kraken/kraken-instrument-envelope/)
+- [OHLCEnvelope](https://apis.io/schemas/kraken/kraken-ohlc-envelope/)
+- [Pair](https://apis.io/schemas/kraken/kraken-pair/)
+- [PingRequest](https://apis.io/schemas/kraken/kraken-ping-request/)
+- [PongResponse](https://apis.io/schemas/kraken/kraken-pong-response/)
+- [PriceLevel](https://apis.io/schemas/kraken/kraken-price-level/)
+- [SubscribeBookRequest](https://apis.io/schemas/kraken/kraken-subscribe-book-request/)
+- [SubscribeInstrumentRequest](https://apis.io/schemas/kraken/kraken-subscribe-instrument-request/)
+- [SubscribeOHLCRequest](https://apis.io/schemas/kraken/kraken-subscribe-ohlc-request/)
+- [SubscribeRequestBase](https://apis.io/schemas/kraken/kraken-subscribe-request-base/)
+- [SubscribeTickerRequest](https://apis.io/schemas/kraken/kraken-subscribe-ticker-request/)
+- [SubscribeTradeRequest](https://apis.io/schemas/kraken/kraken-subscribe-trade-request/)
+- [SubscriptionStatusResponse](https://apis.io/schemas/kraken/kraken-subscription-status-response/)
+- …and 92 more published on APIs.io
+
+#### JSON Structure (117)
+
+Data models expressed in JSON Structure.
+
+- [Futures Rest Account Structure](https://apis.io/json-structure/kraken/futures-rest-account-structure/)
+- [Futures Rest Accounts Response Structure](https://apis.io/json-structure/kraken/futures-rest-accounts-response-structure/)
+- [Futures Rest Edit Order Futures Request Structure](https://apis.io/json-structure/kraken/futures-rest-edit-order-futures-request-structure/)
+- [Futures Rest Instrument Structure](https://apis.io/json-structure/kraken/futures-rest-instrument-structure/)
+- [Futures Rest Instruments Response Structure](https://apis.io/json-structure/kraken/futures-rest-instruments-response-structure/)
+- [Futures Rest Send Order Request Structure](https://apis.io/json-structure/kraken/futures-rest-send-order-request-structure/)
+- [Futures Rest Ticker Structure](https://apis.io/json-structure/kraken/futures-rest-ticker-structure/)
+- [Futures Rest Tickers Response Structure](https://apis.io/json-structure/kraken/futures-rest-tickers-response-structure/)
+- [Kraken Asset Structure](https://apis.io/json-structure/kraken/kraken-asset-structure/)
+- [Kraken Book Data Structure](https://apis.io/json-structure/kraken/kraken-book-data-structure/)
+- [Kraken Book Envelope Structure](https://apis.io/json-structure/kraken/kraken-book-envelope-structure/)
+- [Kraken Candle Structure](https://apis.io/json-structure/kraken/kraken-candle-structure/)
+- [Kraken Instrument Envelope Structure](https://apis.io/json-structure/kraken/kraken-instrument-envelope-structure/)
+- [Kraken Ohlc Envelope Structure](https://apis.io/json-structure/kraken/kraken-ohlc-envelope-structure/)
+- [Kraken Pair Structure](https://apis.io/json-structure/kraken/kraken-pair-structure/)
+- [Kraken Ping Request Structure](https://apis.io/json-structure/kraken/kraken-ping-request-structure/)
+- [Kraken Pong Response Structure](https://apis.io/json-structure/kraken/kraken-pong-response-structure/)
+- [Kraken Price Level Structure](https://apis.io/json-structure/kraken/kraken-price-level-structure/)
+- [Kraken Subscribe Book Request Structure](https://apis.io/json-structure/kraken/kraken-subscribe-book-request-structure/)
+- [Kraken Subscribe Instrument Request Structure](https://apis.io/json-structure/kraken/kraken-subscribe-instrument-request-structure/)
+- [Kraken Subscribe Ohlc Request Structure](https://apis.io/json-structure/kraken/kraken-subscribe-ohlc-request-structure/)
+- [Kraken Subscribe Request Base Structure](https://apis.io/json-structure/kraken/kraken-subscribe-request-base-structure/)
+- [Kraken Subscribe Ticker Request Structure](https://apis.io/json-structure/kraken/kraken-subscribe-ticker-request-structure/)
+- [Kraken Subscribe Trade Request Structure](https://apis.io/json-structure/kraken/kraken-subscribe-trade-request-structure/)
+- [Kraken Subscription Status Response Structure](https://apis.io/json-structure/kraken/kraken-subscription-status-response-structure/)
+- …and 92 more published on APIs.io
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Kraken Context](https://apis.io/jsonld/kraken/kraken-context/)
+
+#### Vocabulary (1)
+
+The provider's domain terms, defined.
+
+- [Kraken Vocabulary](https://apis.io/vocabularies/kraken/kraken-vocabulary/)
+
+#### Examples (71)
+
+Example requests and responses.
+
+- [Futures Rest Batch Order Futures 200 Example](https://apis.io/examples/kraken/futures-rest-batch-order-futures-200-example/)
+- [Futures Rest Cancel All Orders After Futures 200 Example](https://apis.io/examples/kraken/futures-rest-cancel-all-orders-after-futures-200-example/)
+- [Futures Rest Cancel All Orders Futures 200 Example](https://apis.io/examples/kraken/futures-rest-cancel-all-orders-futures-200-example/)
+- [Futures Rest Cancel Order Futures 200 Example](https://apis.io/examples/kraken/futures-rest-cancel-order-futures-200-example/)
+- [Futures Rest Check Api Key V3 200 Example](https://apis.io/examples/kraken/futures-rest-check-api-key-v3-200-example/)
+- [Futures Rest Edit Order Futures 200 Example](https://apis.io/examples/kraken/futures-rest-edit-order-futures-200-example/)
+- [Futures Rest Get Account Log 200 Example](https://apis.io/examples/kraken/futures-rest-get-account-log-200-example/)
+- [Futures Rest Get Accounts 200 Example](https://apis.io/examples/kraken/futures-rest-get-accounts-200-example/)
+- [Futures Rest Get Chart Candles 200 Example](https://apis.io/examples/kraken/futures-rest-get-chart-candles-200-example/)
+- [Futures Rest Get Fills 200 Example](https://apis.io/examples/kraken/futures-rest-get-fills-200-example/)
+- [Futures Rest Get Historical Executions 200 Example](https://apis.io/examples/kraken/futures-rest-get-historical-executions-200-example/)
+- [Futures Rest Get Historical Orders 200 Example](https://apis.io/examples/kraken/futures-rest-get-historical-orders-200-example/)
+- [Futures Rest Get Historical Triggers 200 Example](https://apis.io/examples/kraken/futures-rest-get-historical-triggers-200-example/)
+- [Futures Rest Get Instruments 200 Example](https://apis.io/examples/kraken/futures-rest-get-instruments-200-example/)
+- [Futures Rest Get Instruments Status 200 Example](https://apis.io/examples/kraken/futures-rest-get-instruments-status-200-example/)
+- [Futures Rest Get Market History 200 Example](https://apis.io/examples/kraken/futures-rest-get-market-history-200-example/)
+- [Futures Rest Get Notifications 200 Example](https://apis.io/examples/kraken/futures-rest-get-notifications-200-example/)
+- [Futures Rest Get Open Orders Futures 200 Example](https://apis.io/examples/kraken/futures-rest-get-open-orders-futures-200-example/)
+- [Futures Rest Get Open Positions Futures 200 Example](https://apis.io/examples/kraken/futures-rest-get-open-positions-futures-200-example/)
+- [Futures Rest Get Order Book Futures 200 Example](https://apis.io/examples/kraken/futures-rest-get-order-book-futures-200-example/)
+- [Futures Rest Get Ticker For Symbol 200 Example](https://apis.io/examples/kraken/futures-rest-get-ticker-for-symbol-200-example/)
+- [Futures Rest Get Tickers 200 Example](https://apis.io/examples/kraken/futures-rest-get-tickers-200-example/)
+- [Futures Rest Send Order 200 Example](https://apis.io/examples/kraken/futures-rest-send-order-200-example/)
+- [Futures Rest Transfer Futures 200 Example](https://apis.io/examples/kraken/futures-rest-transfer-futures-200-example/)
+- [Futures Rest Withdrawal Futures 200 Example](https://apis.io/examples/kraken/futures-rest-withdrawal-futures-200-example/)
+- …and 46 more published on APIs.io
+
+#### Collections (16)
+
+Postman and Open Collection request collections.
+
+- [Kraken Futures REST Account API](https://apis.io/collections/kraken/open-kraken-account-api/)
+- [Kraken Futures REST Account Account Data API](https://apis.io/collections/kraken/open-kraken-account-data-api/)
+- [Kraken Futures REST Account Auth API](https://apis.io/collections/kraken/open-kraken-auth-api/)
+- [Kraken Futures REST Account Charts API](https://apis.io/collections/kraken/open-kraken-charts-api/)
+- [Kraken Futures REST Account Earn API](https://apis.io/collections/kraken/open-kraken-earn-api/)
+- [Kraken Futures REST Account Funding API](https://apis.io/collections/kraken/open-kraken-funding-api/)
+- [Kraken Futures REST API](https://apis.io/collections/kraken/open-kraken-futures-rest/)
+- [Kraken Futures REST Account History API](https://apis.io/collections/kraken/open-kraken-history-api/)
+- [Kraken Futures REST Account Market Data API](https://apis.io/collections/kraken/open-kraken-market-data-api/)
+- [Kraken Spot REST API](https://apis.io/collections/kraken/open-kraken-spot-rest/)
+- [Kraken Futures REST Account Subaccounts API](https://apis.io/collections/kraken/open-kraken-subaccounts-api/)
+- [Kraken Futures REST Account Trading API](https://apis.io/collections/kraken/open-kraken-trading-api/)
+- [Kraken Futures REST Account Transfers API](https://apis.io/collections/kraken/open-kraken-transfers-api/)
+- [Kraken Futures REST Account WebSocket API](https://apis.io/collections/kraken/open-kraken-websocket-api/)
+- [Kraken Futures REST API](https://apis.io/collections/kraken/postman-kraken-futures-rest/)
+- [Kraken Spot REST API](https://apis.io/collections/kraken/postman-kraken-spot-rest/)
+
+#### Overlays (14)
+
+OpenAPI overlays, including conversational phrasing for each operation.
+
+- [Kraken Account Api Phrasing Overlay](https://apis.io/overlays/kraken/kraken-account-api-phrasing-overlay/)
+- [Kraken Account Data Api Phrasing Overlay](https://apis.io/overlays/kraken/kraken-account-data-api-phrasing-overlay/)
+- [Kraken Auth Api Phrasing Overlay](https://apis.io/overlays/kraken/kraken-auth-api-phrasing-overlay/)
+- [Kraken Charts Api Phrasing Overlay](https://apis.io/overlays/kraken/kraken-charts-api-phrasing-overlay/)
+- [Kraken Earn Api Phrasing Overlay](https://apis.io/overlays/kraken/kraken-earn-api-phrasing-overlay/)
+- [Kraken Funding Api Phrasing Overlay](https://apis.io/overlays/kraken/kraken-funding-api-phrasing-overlay/)
+- [Kraken Futures Rest Overlay](https://apis.io/overlays/kraken/kraken-futures-rest-overlay/)
+- [Kraken History Api Phrasing Overlay](https://apis.io/overlays/kraken/kraken-history-api-phrasing-overlay/)
+- [Kraken Market Data Api Phrasing Overlay](https://apis.io/overlays/kraken/kraken-market-data-api-phrasing-overlay/)
+- [Kraken Spot Rest Overlay](https://apis.io/overlays/kraken/kraken-spot-rest-overlay/)
+- [Kraken Subaccounts Api Phrasing Overlay](https://apis.io/overlays/kraken/kraken-subaccounts-api-phrasing-overlay/)
+- [Kraken Trading Api Phrasing Overlay](https://apis.io/overlays/kraken/kraken-trading-api-phrasing-overlay/)
+- [Kraken Transfers Api Phrasing Overlay](https://apis.io/overlays/kraken/kraken-transfers-api-phrasing-overlay/)
+- [Kraken Websocket Api Phrasing Overlay](https://apis.io/overlays/kraken/kraken-websocket-api-phrasing-overlay/)
+
+#### Governance rules (3)
+
+Spectral rulesets for the provider's contracts.
+
+- [Kraken — asyncapi rules](https://apis.io/rules/kraken/kraken-asyncapi-spectral-rules/)
+- [Kraken — jsonschema rules](https://apis.io/rules/kraken/kraken-jsonschema-spectral-rules/)
+- [Kraken API Rules](https://apis.io/rules/kraken/kraken-rules/)
+
+#### Security (4)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [Kraken Authentication](https://apis.io/security/kraken/kraken-authentication/)
+- [Kraken Domain Security](https://apis.io/security/kraken/kraken-domain-security/)
+- [Kraken Trust Center](https://apis.io/security/kraken/kraken-trust-center/)
+- [Kraken Vulnerability Disclosure](https://apis.io/security/kraken/kraken-vulnerability-disclosure/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [Kraken Plans Pricing](https://apis.io/plans/kraken/kraken-plans-pricing/)
+
+#### Rate limits (1)
+
+Published request limits.
+
+- [Kraken Rate Limits](https://apis.io/rate-limits/kraken/kraken-rate-limits/)
+
+#### FinOps (1)
+
+What the API costs to run, by operation.
+
+- [Kraken Finops](https://apis.io/finops/kraken/kraken-finops/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
-## APIs
-
-### Kraken Spot REST API
-
-Public and private REST endpoints for the Kraken Spot exchange. Covers public market data (server time, system status, asset info, ticker, OHLC, order book depth, recent trades, recent spreads), private account data (balances, trade balance, open orders, closed orders, query orders, trades history, query trades, open positions, ledgers, query ledgers, trade volume, API key info), trading (add order, edit order, amend order, cancel order, cancel all, cancel all orders after, add order batch, cancel order batch), funding (deposit methods, deposit addresses, deposit status, withdraw info, withdraw, withdraw status, withdrawal cancel, wallet transfer), subaccounts (create, transfer), Earn (allocate, deallocate, allocations, allocation status, strategies), and the WebSocket token endpoint used to authorize private WebSocket subscriptions.
-
-- **Human URL:** [https://docs.kraken.com/api/docs/rest-api/get-server-time](https://docs.kraken.com/api/docs/rest-api/get-server-time)
-- **Base URL:** `https://api.kraken.com`
-
-#### Tags
-
-- Spot
-- REST
-- Trading
-- Market Data
-- Funding
-- Earn
-
-#### Properties
-
-- [Documentation](https://docs.kraken.com/api/docs/rest-api/get-server-time)
-- [API Reference](https://docs.kraken.com/api/docs/category/spot-rest/)
-- [Authentication](https://docs.kraken.com/api/docs/guides/spot-rest-auth)
-- [Rate Limits](https://support.kraken.com/articles/206548367-what-are-the-api-rate-limits)
-- [OpenAPI](openapi/kraken-spot-rest-openapi.yml) — [OpenAPI Specification](https://spec.openapis.org/oas/latest.html)
-- [Postman Collection](collections/kraken-spot-rest.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/kraken-spot-rest.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
-
-### Kraken Spot WebSocket API v2
-
-Real-time market data and private user data over WebSocket v2 using subscribe/unsubscribe semantics. Public channels include ticker (L1), book (L2), trade, ohlc, instrument, and admin frames (status, heartbeat, ping/pong). Authenticated channels include executions and balances. Trading methods include add_order, amend_order, edit_order, cancel_order, cancel_all, cancel_on_disconnect, batch_add, and batch_cancel. The authenticated endpoint requires a token obtained from the Spot REST GetWebSocketsToken operation.
-
-- **Human URL:** [https://docs.kraken.com/api/docs/websocket-v2/ping](https://docs.kraken.com/api/docs/websocket-v2/ping)
-- **Base URL:** `wss://ws.kraken.com/v2`
-
-#### Tags
-
-- Spot
-- WebSocket
-- Market Data
-- Trading
-
-#### Properties
-
-- [Documentation](https://docs.kraken.com/api/docs/category/websocket-v2/)
-- [API Reference](https://docs.kraken.com/api/docs/websocket-v2/ping)
-- [Authentication](https://docs.kraken.com/api/docs/guides/spot-ws-auth)
-- [AsyncAPI](asyncapi/kraken-asyncapi.yml) — [AsyncAPI Specification](https://www.asyncapi.com/docs/reference/specification/latest)
-- [Postman Collection](collections/kraken-futures-rest.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/kraken-futures-rest.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
-- [Postman Collection](collections/kraken-spot-rest.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/kraken-spot-rest.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
-
-### Kraken Spot WebSocket API v1 (Legacy)
-
-Legacy Kraken Spot WebSocket API. Continues to operate alongside v2 but v2 is the recommended path for new integrations. Public channels include ticker, book, trade, ohlc, spread; private channels include ownTrades and openOrders.
-
-- **Human URL:** [https://docs.kraken.com/api/docs/category/websocket-v1](https://docs.kraken.com/api/docs/category/websocket-v1)
-- **Base URL:** `wss://ws.kraken.com`
-
-#### Tags
-
-- Spot
-- WebSocket
-- Legacy
-
-#### Properties
-
-- [Documentation](https://docs.kraken.com/api/docs/category/websocket-v1)
-- [API Reference](https://docs.kraken.com/api/docs/websocket-v1/ping)
-- [Postman Collection](collections/kraken-futures-rest.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/kraken-futures-rest.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
-- [Postman Collection](collections/kraken-spot-rest.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/kraken-spot-rest.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
-
-### Kraken Futures REST API
-
-REST API for the Kraken Futures derivatives exchange (formerly Crypto Facilities). Provides trading (send order, edit order, cancel order, cancel all, batch order), market data (instruments, tickers, orderbook, history, recent orders), account data (accounts, open positions, open orders, fills, notifications, account log, transfers, withdrawal), history (account history, execution events, order events, trigger events, market history), charts (candles, analytics), and API key management endpoints.
-
-- **Human URL:** [https://docs.kraken.com/api/docs/futures-api/trading/get-accounts](https://docs.kraken.com/api/docs/futures-api/trading/get-accounts)
-- **Base URL:** `https://futures.kraken.com/derivatives/api/v3`
-
-#### Tags
-
-- Futures
-- Derivatives
-- REST
-- Trading
-
-#### Properties
-
-- [Documentation](https://docs.kraken.com/api/docs/futures-api/trading/get-accounts)
-- [API Reference](https://docs.kraken.com/api/docs/category/futures-api/)
-- [Authentication](https://docs.kraken.com/api/docs/guides/futures-api-auth)
-- [OpenAPI](openapi/kraken-futures-rest-openapi.yml) — [OpenAPI Specification](https://spec.openapis.org/oas/latest.html)
-- [Postman Collection](collections/kraken-futures-rest.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/kraken-futures-rest.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
-
-### Kraken Futures WebSocket API
-
-Real-time market data and private user feeds for Kraken Futures over WebSocket. Public feeds include trade, book, ticker, ticker_lite, heartbeat; private feeds include fills, open_positions, open_orders, account_log, notifications_auth, deposits_withdrawals.
-
-- **Human URL:** [https://docs.kraken.com/api/docs/category/futures-websocket](https://docs.kraken.com/api/docs/category/futures-websocket)
-- **Base URL:** `wss://futures.kraken.com/ws/v1`
-
-#### Tags
-
-- Futures
-- Derivatives
-- WebSocket
-- Market Data
-
-#### Properties
-
-- [Documentation](https://docs.kraken.com/api/docs/category/futures-websocket)
-- [API Reference](https://docs.kraken.com/api/docs/futures-websocket/feeds/heartbeat)
-- [Postman Collection](collections/kraken-futures-rest.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/kraken-futures-rest.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
-- [Postman Collection](collections/kraken-spot-rest.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/kraken-spot-rest.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
-
-### Kraken FIX API
-
-FIX 4.4 / 5.0 SP2 protocol access for Kraken Spot and Futures, used by institutional and high-frequency clients. Provides order management (NewOrderSingle, OrderCancelRequest, OrderCancelReplaceRequest, etc.) and market data request flows (MarketDataRequest, MarketDataSnapshot/Refresh).
-
-- **Human URL:** [https://docs.kraken.com/api/docs/category/fix-api/](https://docs.kraken.com/api/docs/category/fix-api/)
-- **Base URL:** `colo-london.vip-fix.kraken.com`
-
-#### Tags
-
-- FIX
-- Institutional
-- Spot
-- Futures
-
-#### Properties
-
-- [Documentation](https://docs.kraken.com/api/docs/category/fix-api/)
-- [Authentication](https://docs.kraken.com/api/docs/guides/fix-api-auth)
-- [Postman Collection](collections/kraken-futures-rest.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/kraken-futures-rest.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
-- [Postman Collection](collections/kraken-spot-rest.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/kraken-spot-rest.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
-
-### Kraken NFT API
-
-REST API for Kraken's NFT marketplace surfaces: collections, asset lookups, listings, offers, watchlist, and user portfolio views. The NFT API is consumed alongside the Spot REST API using the same API key authentication scheme.
-
-- **Human URL:** [https://docs.kraken.com/api/docs/category/nft-rest/](https://docs.kraken.com/api/docs/category/nft-rest/)
-- **Base URL:** `https://api.kraken.com`
-
-#### Tags
-
-- NFT
-- Marketplace
-- REST
-
-#### Properties
-
-- [Documentation](https://docs.kraken.com/api/docs/category/nft-rest/)
-- [Postman Collection](collections/kraken-futures-rest.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/kraken-futures-rest.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
-- [Postman Collection](collections/kraken-spot-rest.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/kraken-spot-rest.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
-
-### Kraken Earn API
-
-REST endpoints for Kraken Earn (staking, yield, rewards). Lists strategies, allocates funds to a strategy, deallocates funds, and surfaces allocation status and reward history.
-
-- **Human URL:** [https://docs.kraken.com/api/docs/rest-api/allocate-strategy](https://docs.kraken.com/api/docs/rest-api/allocate-strategy)
-- **Base URL:** `https://api.kraken.com`
-
-#### Tags
-
-- Earn
-- Staking
-- Yield
-- REST
-
-#### Properties
-
-- [Documentation](https://docs.kraken.com/api/docs/rest-api/allocate-strategy)
-- [Postman Collection](collections/kraken-futures-rest.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/kraken-futures-rest.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
-- [Postman Collection](collections/kraken-spot-rest.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/kraken-spot-rest.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
-
-### Kraken Embed REST API
-
-B2B integration API enabling partners to embed Kraken trading, custody, and Earn capabilities into their own products. Provides user management, assets, deposits, withdrawals, quote-based and custom orders, portfolio, Earn features, and webhooks for real-time event delivery.
-
-- **Human URL:** [https://docs.kraken.com/api/docs/category/embed/](https://docs.kraken.com/api/docs/category/embed/)
-- **Base URL:** `https://embed.kraken.com`
-
-#### Tags
-
-- Embed
-- B2B
-- Partner
-- REST
-
-#### Properties
-
-- [Documentation](https://docs.kraken.com/api/docs/category/embed/)
-- [Postman Collection](collections/kraken-futures-rest.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/kraken-futures-rest.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
-- [Postman Collection](collections/kraken-spot-rest.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/kraken-spot-rest.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
-
-### Kraken OAuth REST API
-
-OAuth 2.0 authorization surface allowing third-party applications to request scoped delegated access to a Kraken account holder's data and trading capabilities.
-
-- **Human URL:** [https://docs.kraken.com/api/docs/category/oauth/](https://docs.kraken.com/api/docs/category/oauth/)
-- **Base URL:** `https://www.kraken.com/oauth`
-
-#### Tags
-
-- OAuth
-- Authorization
-- REST
-
-#### Properties
-
-- [Documentation](https://docs.kraken.com/api/docs/category/oauth/)
-- [Postman Collection](collections/kraken-futures-rest.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/kraken-futures-rest.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
-- [Postman Collection](collections/kraken-spot-rest.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/kraken-spot-rest.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
-
-### Kraken Ramp REST API
-
-Fiat on/off-ramp API surface that lets partner applications offer crypto purchase and conversion experiences powered by Kraken liquidity.
-
-- **Human URL:** [https://docs.kraken.com/api/docs/category/ramp/](https://docs.kraken.com/api/docs/category/ramp/)
-- **Base URL:** `https://ramp.kraken.com`
-
-#### Tags
-
-- Ramp
-- On-Ramp
-- Off-Ramp
-- REST
-
-#### Properties
-
-- [Documentation](https://docs.kraken.com/api/docs/category/ramp/)
-- [Postman Collection](collections/kraken-futures-rest.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/kraken-futures-rest.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
-- [Postman Collection](collections/kraken-spot-rest.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/kraken-spot-rest.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
-
-### Kraken Custody REST API
-
-Institutional custody API providing programmatic access to vaulting, sub-vaulting, wallet generation, transfers, and policy/governance configuration for assets held in Kraken Custody.
-
-- **Human URL:** [https://docs.kraken.com/api/docs/category/custody/](https://docs.kraken.com/api/docs/category/custody/)
-- **Base URL:** `https://custody.kraken.com`
-
-#### Tags
-
-- Custody
-- Institutional
-- REST
-
-#### Properties
-
-- [Documentation](https://docs.kraken.com/api/docs/category/custody/)
-- [Postman Collection](collections/kraken-futures-rest.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/kraken-futures-rest.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
-- [Postman Collection](collections/kraken-spot-rest.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/kraken-spot-rest.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
-
-### Kraken OTC REST API
-
-Over-the-counter execution API for institutional clients to request quotes (RFQ), execute block trades, and retrieve OTC trade history.
-
-- **Human URL:** [https://docs.kraken.com/api/docs/category/otc/](https://docs.kraken.com/api/docs/category/otc/)
-- **Base URL:** `https://otc.kraken.com`
-
-#### Tags
-
-- OTC
-- Institutional
-- RFQ
-- REST
-
-#### Properties
-
-- [Documentation](https://docs.kraken.com/api/docs/category/otc/)
-- [Postman Collection](collections/kraken-futures-rest.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/kraken-futures-rest.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
-- [Postman Collection](collections/kraken-spot-rest.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/kraken-spot-rest.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
-
-### Kraken Prime REST + WebSocket + FIX API
-
-Prime brokerage API surface (REST, WebSocket, FIX) for institutional clients consolidating execution, custody, financing, and reporting under a single relationship.
-
-- **Human URL:** [https://docs.kraken.com/api/docs/category/prime/](https://docs.kraken.com/api/docs/category/prime/)
-- **Base URL:** `https://prime.kraken.com`
-
-#### Tags
-
-- Prime
-- Brokerage
-- Institutional
-- REST
-- WebSocket
-- FIX
-
-#### Properties
-
-- [Documentation](https://docs.kraken.com/api/docs/category/prime/)
-- [Postman Collection](collections/kraken-futures-rest.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/kraken-futures-rest.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
-- [Postman Collection](collections/kraken-spot-rest.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/kraken-spot-rest.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
-
-## Common Properties
-
-- [Arazzo Workflows](arazzo/) — [Arazzo Specification](https://spec.openapis.org/arazzo/latest.html)
 - [Website](https://www.kraken.com/)
-- [Portal](https://docs.kraken.com/api/)
-- [Getting Started](https://docs.kraken.com/api/docs/guides/global-intro)
-- [Sign Up](https://www.kraken.com/sign-up)
-- [Authentication](https://docs.kraken.com/api/docs/guides/spot-rest-auth)
+- [Getting started](https://docs.kraken.com/api/docs/guides/global-intro)
 - [Pricing](https://www.kraken.com/features/fee-schedule)
-- [Terms of Service](https://www.kraken.com/legal)
-- [Privacy Policy](https://www.kraken.com/legal/privacy)
-- [Blog](https://blog.kraken.com/)
-- [Status Page](https://status.kraken.com/)
 - [Support](https://support.kraken.com/)
-- [F A Q](https://support.kraken.com/categories/360001393671-Trading-Funding)
-- [GitHub Organization](https://github.com/krakenfx)
-- [GitHub Organization](https://github.com/CryptoFacilities)
-- [SDK](https://github.com/krakenfx/api-go)
-- [SDK](https://github.com/krakenfx/kraken-api-client)
-- [SDK](https://github.com/krakenfx/kraken-wsclient-py)
-- [SDK](https://github.com/CryptoFacilities/REST-v3-Python)
-- [SDK](https://github.com/CryptoFacilities/REST-v3-Java)
-- [SDK](https://github.com/CryptoFacilities/REST-v3-CSharp)
-- [SDK](https://github.com/CryptoFacilities/REST-v3-NodeJs)
-- [SDK](https://github.com/CryptoFacilities/REST-v3-kotlin)
-- [SDK](https://github.com/CryptoFacilities/WebSocket-v1-Python)
-- [SDK](https://github.com/CryptoFacilities/WebSocket-v1-CSharp)
-- [SDK](https://github.com/CryptoFacilities/WebSocket-v1-Rust)
-- [C L I](https://github.com/krakenfx/kraken-cli)
-- [Tools](https://github.com/krakenfx/kraken-cli)
-- [Tools](https://github.com/oilst/kraken-mcp)
-- [Tools](https://github.com/krakenfx/wallet)
-- [Spectral Rules](rules/kraken-rules.yml)
-- [Vocabulary](vocabulary/kraken-vocabulary.yml)
-- [J S O N- L D](json-ld/kraken-context.jsonld)
-- [Plans](plans/kraken-plans-pricing.yml)
-- [Rate Limits](rate-limits/kraken-rate-limits.yml)
-- [Fin Ops](finops/kraken-finops.yml)
-- [Features](undefined)
-- [Use Cases](undefined)
-- [Integrations](undefined)
-- [Solutions](undefined)
+- [Blog](https://blog.kraken.com/)
+- [Terms of service](https://www.kraken.com/legal)
+- [Privacy policy](https://www.kraken.com/legal/privacy)
+- [GitHub](https://github.com/krakenfx)
+- [Status](https://status.kraken.com/)
 
-## Maintainers
+## API Evangelist rating
 
-**FN:** Kin Lane
-**Email:** kin@apievangelist.com
+**Kin Score 64.4** — strong · rubric 0.25.0 · scored 2026-10-23
+
+| Facet | Score |
+|---|---|
+| Discoverability | 78.3 |
+| Contract quality | 43.7 |
+| Contract governance | 31.8 |
+| Operational transparency | 36.8 |
+| Developer ergonomics | 89.3 |
+| Access clarity | 60.5 |
+
+**Agent readiness 35.4** — agent-ready
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | derived (partial credit) |
+| Reversibility Documented | documented (partial credit) |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | bearer (partial credit) |
+| Idempotency | — |
+| Error Semantics | documented (partial credit) |
+| OpenAPI Examples | verified |
+| Rate Limit Signal | documented (partial credit) |
+| Event Surface Described | derived (partial credit) |
+| Agent Skills | — |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | distinct |
+
+**Regulatory alignment 46.3** — Securities & Market Data
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/kraken/](https://apis.io/providers/kraken/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Kraken: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/kraken/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
