@@ -72,14 +72,14 @@ Kraken is one of the world's largest and longest-running cryptocurrency exchange
 
 Everything profiled for Kraken is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/kraken/](https://apis.io/providers/kraken/)** — or go straight to one of the APIs or properties below.
 
-### APIs (24)
+### APIs (26)
 
 - [Kraken Spot WebSocket API v2](https://apis.io/apis/kraken/kraken-spot-websocket-api-v2/) — Real-time market data and private user data over WebSocket v2 using subscribe/unsubscribe semantics. Public channels include ticker (L1), book (L2), trade,…
 - [Kraken Spot WebSocket API v1 (Legacy)](https://apis.io/apis/kraken/kraken-spot-websocket-api-v1-legacy/) — Legacy Kraken Spot WebSocket API. Continues to operate alongside v2 but v2 is the recommended path for new integrations. Public channels include ticker,…
 - [Kraken Futures WebSocket API](https://apis.io/apis/kraken/kraken-futures-websocket-api/) — Real-time market data and private user feeds for Kraken Futures over WebSocket. Public feeds include trade, book, ticker, ticker_lite, heartbeat; private…
 - [Kraken FIX API](https://apis.io/apis/kraken/kraken-fix-api/) — FIX 4.4 / 5.0 SP2 protocol access for Kraken Spot and Futures, used by institutional and high-frequency clients. Provides order management (NewOrderSingle,…
 - [Kraken NFT API](https://apis.io/apis/kraken/kraken-nft-api/) — REST API for Kraken's NFT marketplace surfaces: collections, asset lookups, listings, offers, watchlist, and user portfolio views. The NFT API is consumed…
-- [Kraken Earn API](https://apis.io/apis/kraken/kraken-earn-api/) — REST endpoints for Kraken Earn (staking, yield, rewards). Lists strategies, allocates funds to a strategy, deallocates funds, and surfaces allocation status…
+- [Kraken Earn API](https://apis.io/apis/kraken/kraken-earn-api-2/) — REST endpoints for Kraken Earn (staking, yield, rewards). Lists strategies, allocates funds to a strategy, deallocates funds, and surfaces allocation status…
 - [Kraken Embed REST API](https://apis.io/apis/kraken/kraken-embed-rest-api/) — B2B integration API enabling partners to embed Kraken trading, custody, and Earn capabilities into their own products. Provides user management, assets,…
 - [Kraken OAuth REST API](https://apis.io/apis/kraken/kraken-oauth-rest-api/) — OAuth 2.0 authorization surface allowing third-party applications to request scoped delegated access to a Kraken account holder's data and trading capabilities.
 - [Kraken Ramp REST API](https://apis.io/apis/kraken/kraken-ramp-rest-api/) — Fiat on/off-ramp API surface that lets partner applications offer crypto purchase and conversion experiences powered by Kraken liquidity.
@@ -93,11 +93,13 @@ Everything profiled for Kraken is published on APIs.io rather than in this repos
 - [Kraken Earn API](https://apis.io/apis/kraken/kraken-earn-api/) — Staking and yield allocation endpoints
 - [Kraken Funding API](https://apis.io/apis/kraken/kraken-funding-api/) — Private endpoints for deposits, withdrawals, and transfers
 - [Kraken History API](https://apis.io/apis/kraken/kraken-history-api/) — Account, execution, order, trigger, and market history
-- [Kraken Market Data API](https://apis.io/apis/kraken/kraken-market-data-api/) — Public market data (no authentication required)
 - [Kraken Subaccounts API](https://apis.io/apis/kraken/kraken-subaccounts-api/) — Subaccount creation and inter-account transfers
-- [Kraken Trading API](https://apis.io/apis/kraken/kraken-trading-api/) — Order placement, edit, and cancellation
 - [Kraken Transfers API](https://apis.io/apis/kraken/kraken-transfers-api/) — Wallet, margin, and subaccount transfers
 - [Kraken WebSocket API](https://apis.io/apis/kraken/kraken-websocket-api/) — Endpoints that mint tokens for private WebSocket subscriptions
+- [Kraken Funding Beta API](https://apis.io/apis/kraken/kraken-funding-beta-api/) — The funding-beta API from Kraken — 12 operation(s) for funding-beta.
+- [Kraken Transparency API](https://apis.io/apis/kraken/kraken-transparency-api/) — The Transparency API from Kraken — 2 operation(s) for transparency.
+- [Kraken Market Data API](https://apis.io/apis/kraken/kraken-market-data-api/) — The Market Data API from Kraken, for market data.
+- [Kraken Trading API](https://apis.io/apis/kraken/kraken-trading-api/) — The Trading API from Kraken, for trading.
 
 ### Published properties
 
@@ -118,11 +120,12 @@ Multi-step workflows that chain operations into a business task.
 - [Kraken Reconcile Spot Trade History](https://apis.io/arazzos/kraken/kraken-reconcile-trade-history-workflow/)
 - [Kraken Withdraw Funds with Fee Preview](https://apis.io/arazzos/kraken/kraken-withdraw-funds-workflow/)
 
-#### AsyncAPI (1)
+#### AsyncAPI (2)
 
 Event-driven and webhook contracts.
 
 - [Kraken Spot WebSocket API v2](https://apis.io/asyncapis/kraken/kraken-asyncapi/)
+- [Kraken Webhooks](https://apis.io/asyncapis/kraken/kraken-webhooks/)
 
 #### Event channels (6)
 
@@ -134,12 +137,6 @@ Individual events and webhooks the provider emits.
 - [ping](https://apis.io/channels/kraken/ping/)
 - [ticker](https://apis.io/channels/kraken/ticker/)
 - [trade](https://apis.io/channels/kraken/trade/)
-
-#### GraphQL (1)
-
-GraphQL schemas.
-
-- [Moved to /providers/kraken/](https://apis.io/graphqls/kraken/kraken-graphql/)
 
 #### MCP servers (1)
 
@@ -153,7 +150,7 @@ Which operations an agent can call, which act, and which need a human in the loo
 
 - [Kraken Agentic Access](https://apis.io/agentic-access/kraken/kraken-agentic-access/)
 
-#### JSON Schema (117)
+#### JSON Schema (159)
 
 The data models the API reads and writes.
 
@@ -165,24 +162,24 @@ The data models the API reads and writes.
 - [SendOrderRequest](https://apis.io/schemas/kraken/futures-rest-send-order-request/)
 - [Ticker](https://apis.io/schemas/kraken/futures-rest-ticker/)
 - [TickersResponse](https://apis.io/schemas/kraken/futures-rest-tickers-response/)
+- [AccountTransferRequest](https://apis.io/schemas/kraken/kraken-account-transfer-request/)
+- [AccountTransferResponse](https://apis.io/schemas/kraken/kraken-account-transfer-response/)
+- [AccountsResponse](https://apis.io/schemas/kraken/kraken-accounts-response/)
+- [Add Standard Order Request Body](https://apis.io/schemas/kraken/kraken-add/)
+- [AddOrderRequest](https://apis.io/schemas/kraken/kraken-add-order-request/)
+- [addresses-4](https://apis.io/schemas/kraken/kraken-addresses-4/)
+- [Amend Order Request Body](https://apis.io/schemas/kraken/kraken-amend/)
+- [amends-2](https://apis.io/schemas/kraken/kraken-amends-2/)
 - [Asset](https://apis.io/schemas/kraken/kraken-asset/)
+- [BaseEnvelope](https://apis.io/schemas/kraken/kraken-base-envelope/)
+- [Add Standard Order Request Body](https://apis.io/schemas/kraken/kraken-batchadd/)
 - [BookData](https://apis.io/schemas/kraken/kraken-book-data/)
 - [BookEnvelope](https://apis.io/schemas/kraken/kraken-book-envelope/)
 - [Candle](https://apis.io/schemas/kraken/kraken-candle/)
-- [InstrumentEnvelope](https://apis.io/schemas/kraken/kraken-instrument-envelope/)
-- [OHLCEnvelope](https://apis.io/schemas/kraken/kraken-ohlc-envelope/)
-- [Pair](https://apis.io/schemas/kraken/kraken-pair/)
-- [PingRequest](https://apis.io/schemas/kraken/kraken-ping-request/)
-- [PongResponse](https://apis.io/schemas/kraken/kraken-pong-response/)
-- [PriceLevel](https://apis.io/schemas/kraken/kraken-price-level/)
-- [SubscribeBookRequest](https://apis.io/schemas/kraken/kraken-subscribe-book-request/)
-- [SubscribeInstrumentRequest](https://apis.io/schemas/kraken/kraken-subscribe-instrument-request/)
-- [SubscribeOHLCRequest](https://apis.io/schemas/kraken/kraken-subscribe-ohlc-request/)
-- [SubscribeRequestBase](https://apis.io/schemas/kraken/kraken-subscribe-request-base/)
-- [SubscribeTickerRequest](https://apis.io/schemas/kraken/kraken-subscribe-ticker-request/)
-- [SubscribeTradeRequest](https://apis.io/schemas/kraken/kraken-subscribe-trade-request/)
-- [SubscriptionStatusResponse](https://apis.io/schemas/kraken/kraken-subscription-status-response/)
-- …and 92 more published on APIs.io
+- [CreateSubaccountRequest](https://apis.io/schemas/kraken/kraken-create-subaccount-request/)
+- [CreateSubaccountResponse](https://apis.io/schemas/kraken/kraken-create-subaccount-response/)
+- [EarnAllocateRequest](https://apis.io/schemas/kraken/kraken-earn-allocate-request/)
+- …and 134 more published on APIs.io
 
 #### JSON Structure (117)
 
@@ -279,16 +276,18 @@ Postman and Open Collection request collections.
 - [Kraken Futures REST API](https://apis.io/collections/kraken/postman-kraken-futures-rest/)
 - [Kraken Spot REST API](https://apis.io/collections/kraken/postman-kraken-spot-rest/)
 
-#### Overlays (14)
+#### Overlays (17)
 
 OpenAPI overlays, including conversational phrasing for each operation.
 
+- [Kraken Account Api Certification Overlay](https://apis.io/overlays/kraken/kraken-account-api-certification-overlay/)
 - [Kraken Account Api Phrasing Overlay](https://apis.io/overlays/kraken/kraken-account-api-phrasing-overlay/)
 - [Kraken Account Data Api Phrasing Overlay](https://apis.io/overlays/kraken/kraken-account-data-api-phrasing-overlay/)
 - [Kraken Auth Api Phrasing Overlay](https://apis.io/overlays/kraken/kraken-auth-api-phrasing-overlay/)
 - [Kraken Charts Api Phrasing Overlay](https://apis.io/overlays/kraken/kraken-charts-api-phrasing-overlay/)
 - [Kraken Earn Api Phrasing Overlay](https://apis.io/overlays/kraken/kraken-earn-api-phrasing-overlay/)
 - [Kraken Funding Api Phrasing Overlay](https://apis.io/overlays/kraken/kraken-funding-api-phrasing-overlay/)
+- [Kraken Funding Beta Api Phrasing Overlay](https://apis.io/overlays/kraken/kraken-funding-beta-api-phrasing-overlay/)
 - [Kraken Futures Rest Overlay](https://apis.io/overlays/kraken/kraken-futures-rest-overlay/)
 - [Kraken History Api Phrasing Overlay](https://apis.io/overlays/kraken/kraken-history-api-phrasing-overlay/)
 - [Kraken Market Data Api Phrasing Overlay](https://apis.io/overlays/kraken/kraken-market-data-api-phrasing-overlay/)
@@ -296,6 +295,7 @@ OpenAPI overlays, including conversational phrasing for each operation.
 - [Kraken Subaccounts Api Phrasing Overlay](https://apis.io/overlays/kraken/kraken-subaccounts-api-phrasing-overlay/)
 - [Kraken Trading Api Phrasing Overlay](https://apis.io/overlays/kraken/kraken-trading-api-phrasing-overlay/)
 - [Kraken Transfers Api Phrasing Overlay](https://apis.io/overlays/kraken/kraken-transfers-api-phrasing-overlay/)
+- [Kraken Transparency Api Phrasing Overlay](https://apis.io/overlays/kraken/kraken-transparency-api-phrasing-overlay/)
 - [Kraken Websocket Api Phrasing Overlay](https://apis.io/overlays/kraken/kraken-websocket-api-phrasing-overlay/)
 
 #### Governance rules (3)
@@ -338,10 +338,15 @@ What the API costs to run, by operation.
 Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
 - [Website](https://www.kraken.com/)
+- [Documentation](https://docs.kraken.com/)
 - [Getting started](https://docs.kraken.com/api/docs/guides/global-intro)
+- [API reference](https://docs.kraken.com/exchange/api-reference/unified-websocket)
 - [Pricing](https://www.kraken.com/features/fee-schedule)
 - [Support](https://support.kraken.com/)
+- [Changelog](https://www.kraken.com/press/releases)
 - [Blog](https://blog.kraken.com/)
+- [Security](https://www.kraken.com/features/security)
+- [Compliance](https://trust.payward.com/)
 - [Terms of service](https://www.kraken.com/legal)
 - [Privacy policy](https://www.kraken.com/legal/privacy)
 - [GitHub](https://github.com/krakenfx)
@@ -349,42 +354,47 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 64.4** — strong · rubric 0.25.0 · scored 2026-10-23
+**Kin Score 62.5** — strong · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
-| Discoverability | 78.3 |
-| Contract quality | 43.7 |
+| Discoverability | 71.7 |
+| Contract quality | 43.5 |
 | Contract governance | 31.8 |
-| Operational transparency | 36.8 |
+| Operational transparency | 35.7 |
 | Developer ergonomics | 89.3 |
-| Access clarity | 60.5 |
+| Access clarity | 55.3 |
 
-**Agent readiness 35.4** — agent-ready
+**Agent readiness 49.5** — agent-ready (gated down from agent-native)
 
 | Agent-readiness dimension | Result |
 |---|---|
 | Spec Presence | yes |
 | Agentic Access | derived (partial credit) |
-| Reversibility Documented | documented (partial credit) |
+| Reversibility Documented | verified |
 | MCP Server | documented (partial credit) |
-| Auth Clarity | bearer (partial credit) |
+| Auth Clarity | served (partial credit) |
 | Idempotency | — |
 | Error Semantics | documented (partial credit) |
 | OpenAPI Examples | verified |
 | Rate Limit Signal | documented (partial credit) |
-| Event Surface Described | derived (partial credit) |
+| Event Surface Described | verified |
 | Agent Skills | — |
 | Well Known Catalog | — |
 | Consent Identity | — |
 | Agent Card | — |
 | Dry Run Mode | — |
-| Delegated Identity | — |
+| Delegated Identity | served (partial credit) |
 | Protected Resource Metadata | — |
-| Dynamic Client Registration | — |
+| Dynamic Client Registration | yes |
 | Agentic Commerce | — |
 | Pagination Ratio | na |
 | Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | yes |
+| Unattended Agent Grants | na |
 
 **Regulatory alignment 46.3** — Securities & Market Data
 
